@@ -1,0 +1,5 @@
+train_json: data/train.json
+batch_size: 1
+epochs: 1
+learning_rate: 2e-4
+save_dir: outputs/lora_checkpoint
